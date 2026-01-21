@@ -1,16 +1,20 @@
-# React + Vite
+# 🚕 Ride Booking App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, ride-booking application built with React. This project showcases a clean, component-based architecture and a sleek, consistent user interface for a fictional ride-hailing service.
 
-Currently, two official plugins are available:
+## ✨ Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **👤 User Profile Management:** View and edit user name, email, and phone number.
+- **💳 Wallet System:** Check your current balance and add funds using preset or custom amounts.
+- **🚗 Ride Booking Flow:** A multi-step process to book a ride:
+    - Enter pickup and destination.
+    - Select from available ride options.
+    - View driver and trip status.
+- **🧭 Simple Navigation:** A custom bottom navigation bar allows easy switching between Home, Rides, and Profile screens.
 
-## React Compiler
+## 🛠️ Built With
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **[React](https://reactjs.org/)** - A JavaScript library for building user interfaces.
+- **[Redux Toolkit](https://redux-toolkit.js.org/)** - For predictable state management.
+- **CSS** - Custom styling with a modern, dark-mode-first approach using Flexbox and Grid.
+- **[Vite](https://vitejs.dev/)** - Next-generation frontend tooling for a fast development experience.
